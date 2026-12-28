@@ -1,12 +1,12 @@
 # TripGO 旅遊規劃（Windows 版）
 
-在地圖上排每天的行程：加景點、用箭頭接出順序、設定交通方式，開車和走路會自動沿道路算出路線與時間。也可以下載離線地圖，出國沒網路時一樣能看。
+在地圖上排每天的行程：加景點、用箭頭接出順序、設定交通方式，開車和走路會自動沿道路算出路線與時間，大眾運輸會自動找地鐵、電車、火車路線。也可以下載離線地圖，出國沒網路時一樣能看。
 
 ![TripGO 畫面](docs/screenshot.png)
 
 ## 下載
 
-到 **[Releases](../../releases/latest)** 下載 `TripGO-v0.1.1-win-x64.zip`。
+到 **[Releases](../../releases/latest)** 下載 `TripGO-v0.1.2-win-x64.zip`。
 
 1. 把壓縮檔解壓縮到你想放的地方，例如 `D:\TripGO`。不要放在 `C:\Program Files`。
 2. 雙擊 `TripGO.exe` 開啟。已經內含執行環境，不用另外安裝 .NET。
@@ -21,11 +21,12 @@
 
 - 多個旅遊專案，用下拉選單切換每一天，景點可加說明和照片，每天可記住宿、待辦清單等備註
 - 箭頭排順序，交通方式可選開車、走路、大眾運輸、渡輪、飛機
+- 大眾運輸沿鐵路畫線，列出走路與搭車的每一段，最多轉乘一次（不含公車、班次、票價，時間是估計值）
 - 搜尋地名，或直接貼上 Google 地圖的座標、網址
 - 全程總覽、所有旅行的足跡地圖
 - 長按景點可用 Google 地圖導航
 - 下載離線地圖（專案範圍、畫面範圍或全球）
-- 每個專案是一個 `.tripgo.json` 檔，放在 `TripGO.exe` 旁的 `project` 資料夾，備份、分享都很方便
+- 每個專案是一個 `.tripgo.json` 檔，放在 `TripGO.exe` 旁的 `project` 資料夾，備份很方便；按「📤 分享」可用 LINE、微信等傳給別人，對方把檔案拖進視窗就能匯入
 
 詳細操作請看壓縮檔裡的 `manuals\使用手冊.pdf`。
 
@@ -47,4 +48,4 @@
 
 ## 使用的免費服務
 
-地圖 © [OpenStreetMap](https://www.openstreetmap.org/copyright) 貢獻者；地名搜尋使用 Nominatim；路線計算使用 OSRM；離線地圖使用 Protomaps。
+地圖 © [OpenStreetMap](https://www.openstreetmap.org/copyright) 貢獻者；地名搜尋使用 Nominatim；開車、走路路線使用 OSRM；鐵路路線使用 Overpass API（private.coffee）；離線地圖使用 Protomaps。
